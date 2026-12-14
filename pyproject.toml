@@ -1,0 +1,4 @@
+[project]
+name = "rivoj"
+version = "0.1.0"
+description = "rivoj - antimeridian for geographic coordinates, in Python"
